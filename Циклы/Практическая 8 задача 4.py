@@ -10,7 +10,7 @@ total_days_n = int(input("Введите количество дней для р
 #Коэффициэнт ежедневного роста
 growth_multiplier = 1 + daily_growth_percent_p / 100
 
-#Перебор дней (ВКЛЮЧИТЕЛЬНО)
+#Перебор дней (ВКЛЮЧИТЕЛЬНО), нууу и по мелочи вычисления популяции к дню
 for day_number in range(1, total_days_n + 1):
-    print(day_number, current_population_m)
+    print(day_number, int(current_population_m))
     current_population_m *= growth_multiplier
