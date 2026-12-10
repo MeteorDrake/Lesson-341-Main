@@ -10,10 +10,7 @@ while current_number < max_number:
 
     #Пропускзапрещенных числе
     if (
-        (5 <= current_number <= 9)
-        or (17 <= current_number <= 37)
-        or (78 <= current_number <= 87)
-    ):
+        (5 <= current_number <= 9) or (17 <= current_number <= 37) or (78 <= current_number <= 87)):
         continue
 
     #Вывод
